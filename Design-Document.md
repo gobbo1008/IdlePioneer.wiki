@@ -24,6 +24,18 @@
 ### Influences (Brief)
 #### Kitten Game
 * Game, browser-based
+* Civilisation-building idle game
 
 #### Township
 * Game, mobile (?)
+
+### Elevator Pitch
+A Kitten Game-style idle game with more direct control over settlement layout.
+
+### Project Description (Brief)
+
+### Project Description (Detailed)
+
+## What Sets This Project Apart from Others?
+
+### Core Gameplay Mechanics (Detailed)
