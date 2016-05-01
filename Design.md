@@ -1,1 +1,2 @@
+[[Inspirations]]
 [[Design Document]]
