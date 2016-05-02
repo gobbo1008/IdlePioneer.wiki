@@ -6,8 +6,9 @@
 * Fantasy?
 
 ### Core Gameplay Mechanics Brief
-* (Eventual) collection of resources without player interaction
+* Resource collection (initially manual, then automatic)
 * Tech tree for player to work up through
+* Town management
 
 ### Targeted Platforms
 * Desktop browsers
@@ -39,3 +40,8 @@ A Kitten Game-style idle game with more direct control over settlement layout.
 ## What Sets This Project Apart from Others?
 
 ### Core Gameplay Mechanics (Detailed)
+
+#### Resource Collection
+Player starts off collecting a few resources manually. Eventually (shortly after starting thge game?) tech tree advances or other progression (extra villagers?) allow the automation of resource collection.
+
+#### Tech Tree
